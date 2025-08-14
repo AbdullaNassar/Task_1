@@ -1,0 +1,18 @@
+{
+  "assignments": [],
+  "unassigned": [],
+  "capacityUsage": [
+    {
+      "courierId": "Bosta",
+      "totalWeight": 0
+    },
+    {
+      "courierId": "Weevo",
+      "totalWeight": 0
+    },
+    {
+      "courierId": "SafeShip",
+      "totalWeight": 0
+    }
+  ]
+}
